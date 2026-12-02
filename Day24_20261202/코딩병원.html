@@ -1,0 +1,83 @@
+<!-- 코딩병원.html -->
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>코딩병원</title>
+</head>
+<body>
+    <h1>🏥 코딩병원</h1>
+
+    <p>우리 동네 가정의학 점문 병원 <strong>온라인 예약 시 대기 없이 진료</strong></p>
+    <p>📢 공지: <mark>12월 25일(금) 성탄절 휴진</mark>합니다.</p>
+
+    <img width="800" height="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZaiystFQWABoNT8z-ojM9Kk0GVu9N5ypijAjQ3p6fA-GU92h6sDZ_Jjo&s=10" alt="병원사진">
+
+    <br><hr><br>
+
+    <h2>🕖 진료 시간</h2>
+    <ul>
+        <li>평일 : 09:00 ~ 18:00 (점심시간 13:00 ~ 14:00)</li>
+        <li>토요일 : 09:00 ~ 13:00</li>
+        <li>일요일 공휴일 : <strong>휴진</strong></li>
+    </ul>
+
+    <br><hr><br>
+
+    <h2>🧑‍⚕️ 의료진 소개</h2>
+    <h3>김코딩 원장</h3>
+    <img width="300" height="300" loading="lazy" src="https://img.magnific.com/premium-vector/doctor-character-is-cheerful-with-flat-design-style_995281-4404.jpg?semt=ais_hybrid&w=740&q=80" alt="김코딩 원장 사진">
+    <p>내과 전문의 - 감기, 고혈압, 당뇨</p>
+    <h3>이파이 부원장</h3>
+    <img width="300" height="300" loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw8f7Dfujla4vu0RnJWNHMvLFUuhq3HNrh7H1z8uiigw&s" alt="이파이 부원장 사진">
+    <p>소아과 전문의 - 예방접종, 영유아 검진</p>
+    <h3>빅에이치 과장</h3>
+    <img width="300" height="300" loading="lazy" src="https://cdn.crowdpic.net/detail-thumb/thumb_d_9C884C02B0784055A32A7BF8CBA5198C.png" alt="빅에이치 과장 사진">
+    <p>정형외과 전문의 - 허리, 무릎, 관절</p>
+
+    <br><hr><br>
+
+    <h2>🗒️ 예약 방법</h2>
+    <ol>
+        <li>환자 정보를 입력한다</li>
+        <li>진료과와 날짜, 시간을 고른다</li>
+        <li>증상을 체크하고 자세히 적는다</li>
+        <li>동의 항목을 체크하고 예약하기를 누른다</li>
+        <li>문자로 예약 확정 안내를 받는다</li>
+    </ol>
+
+    <br><hr><br>
+
+    <h2>📝 온라인 예약</h2>
+    <p><strong>*</strong> 표시는 필수 입력입니다.</p>
+    <h3>1. 환자 정보</h3>
+    <p>이름 <strong>*</strong> <input type="text" placeholder="홍길동"></p>
+    <p>생년월일 <strong>*</strong> <input type="date"></p>
+    <p>성별<strong>*</strong></p>
+    <input type="radio" name="성별">남성
+    <input type="radio" name="성별">여성
+    <p>연락처<strong>*</strong> <input type="tel" placeholder="010-0000-0000"></p>
+    <p>이메일 <input type="email" placeholder="example@mail.com"></p>
+
+    <h2>2. 진료 정보</h2>
+    <p>진료 구분 <strong>*</strong></p>
+    <input type="radio" name="진료구분">초진 (처음 방문)
+    <input type="radio" name="진료구분">재진 (방문한 적 있음)
+    <p>진료과<strong>*</strong> <select >
+         <option value="">내과</option>
+         <option value="">소아과</option>
+         <option value="">정형외과</option>
+        </select></p>
+    <p>담당 의사<select >
+         <option value="">지정 안 함</option>
+         <option value="">김코딩 원장</option>
+         <option value="">이파이 부원장</option>
+         <option value="">빅에이치 과장</option>
+        </select></p>
+    <p>예약 날짜<strong>*</strong> <input type="date" name="" id=""></p>
+
+    <p>예약 시간<strong>*</strong> <input type="time" name="" id=""></p>
+</body>
+</html>
